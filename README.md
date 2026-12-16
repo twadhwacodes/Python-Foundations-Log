@@ -1,2 +1,31 @@
-# Python-Foundations-Log
-My step-by-step Python foundations, CS50P practice, HackerRank solutions, and automation scripts.
+# 🐍 Python Foundations & Coding Log
+
+Hi! I'm **Tanish Wadhwa**, a Class 11 student documenting my step-by-step journey mastering Python, algorithmic problem-solving, and automation from scratch.
+
+This repository serves as my central hub—click any link below to jump straight to my code, notes, and practice solutions.
+
+---
+
+### 📂 Quick Navigation (Click to Open)
+
+* 📘 **[CS50P Lecture Practice & Notes](./01-CS50P-Notes/)** — Code examples, syntax experiments, and personal summaries from Harvard's CS50P.
+* 🏆 **[HackerRank Solutions](./02-HackerRank/)** — My step-by-step solutions on the road to the 5-Star Python Badge.
+* 🧩 **[Practice Exercises (PYnative & W3Resource)](./03-Practice-Exercises/)** — Daily topic-wise drills with problem statements and solutions.
+* ⚙️ **[Automate the Boring Stuff Scripts](./04-Automation-Scripts/)** — Practical mini-projects for file handling, regex, and task automation.
+
+---
+
+### 📈 Current Progress Tracker
+
+| Module / Platform | Focus Area | Status | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **CS50P: Week 0** | Functions & Variables | ✅ Done | [View Notes](./01-CS50P-Notes/Week-00/) |
+| **CS50P: Week 1** | Conditionals | 🔄 In Progress | [View Notes](./01-CS50P-Notes/Week-01/) |
+| **HackerRank Python** | Easy Drills (Target: 5-Star) | 🔄 In Progress | [View Code](./02-HackerRank/) |
+| **Automate the Boring Stuff** | Chapters 1–6 Basics | ⏳ Up Next | [View Scripts](./04-Automation-Scripts/) |
+
+---
+
+### 🔗 External Profiles
+* **HackerRank:** [My Profile](https://hackerrank.com) *(Add your link here)*
+* **Codeforces / CodeChef:** *(Coming in Phase 2)*
