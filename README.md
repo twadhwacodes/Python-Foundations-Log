@@ -24,6 +24,8 @@ This repository serves as my central hub—click any link below to jump straight
 | **CS50P: Week 1** | Conditionals | 🔄 In Progress | [View Notes](./01-CS50P-Notes/Week-01/) |
 | **HackerRank Python** | Easy Drills (Target: 5-Star) | 🔄 In Progress | [View Code](./02-HackerRank/) |
 | **Automate the Boring Stuff** | Chapters 1–6 Basics | ⏳ Up Next | [View Scripts](./04-Automation-Scripts/) |
+| **Personal Study Notes** | Concept Summaries & Cheat Sheets | 🔄 In Progress | [View Notes](./05-Personal-Notes/) |
+
 
 ---
 
