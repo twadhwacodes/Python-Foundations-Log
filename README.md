@@ -12,6 +12,7 @@ This repository serves as my central hub—click any link below to jump straight
 * 🏆 **[HackerRank Solutions](./02-HackerRank/)** — My step-by-step solutions on the road to the 5-Star Python Badge.
 * 🧩 **[Practice Exercises (PYnative & W3Resource)](./03-Practice-Exercises/)** — Daily topic-wise drills with problem statements and solutions.
 * ⚙️ **[Automate the Boring Stuff Scripts](./04-Automation-Scripts/)** — Practical mini-projects for file handling, regex, and task automation.
+* 📝 **[Personal Study Notes](./05-Personal-Notes/)** — Concept summaries, syntax cheat sheets, and key takeaways.
 
 ---
 
