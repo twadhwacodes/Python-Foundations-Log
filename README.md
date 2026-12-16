@@ -30,5 +30,5 @@ This repository serves as my central hub—click any link below to jump straight
 ---
 
 ### 🔗 External Profiles
-* **HackerRank:** [My Profile](https://hackerrank.com) *(Add your link here)*
+* **HackerRank:** https://www.hackerrank.com/profile/wadhwatanish674
 * **Codeforces / CodeChef:** *(Coming in Phase 2)*
