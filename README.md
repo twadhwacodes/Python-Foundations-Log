@@ -1,4 +1,7 @@
 # 🐍 Python Foundations & Coding Log
+<img width="640" height="427" alt="data-5606639_640" src="https://github.com/user-attachments/assets/995b2803-0740-4735-b9c8-5ffa0e9bc25a" />
+
+
 
 Hi! I'm **Tanish Wadhwa**, a Class 11 student documenting my step-by-step journey mastering Python, algorithmic problem-solving, and automation from scratch.
 
