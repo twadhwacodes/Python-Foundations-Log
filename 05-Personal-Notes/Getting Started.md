@@ -13,7 +13,7 @@ Common programming languages include:
 ## About This Repository
 
 In this repository (`Python-Foundations-Log`), we are learning the **Python** programming language:
-<img width="500" alt="لغة-بايثون" src="https://github.com/user-attachments/assets/b646e105-bdc8-4b90-b224-a4dd92275c48" />
+<img width="300" alt="لغة-بايثون" src="https://github.com/user-attachments/assets/b646e105-bdc8-4b90-b224-a4dd92275c48" />
 
 * **Overview:** Python is an open-source, object-oriented, high-level programming language created by Guido van Rossum in 1991 at CWI (National Research Institute for Mathematics and Computer Science) in the Netherlands, and is now stewarded by the Python Software Foundation (PSF).
 * **Roots:** Python was influenced by the **ABC** teaching language, which was designed as a clean alternative to BASIC.
