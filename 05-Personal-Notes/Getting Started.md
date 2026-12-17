@@ -13,6 +13,8 @@ Common programming languages include:
 ## About This Repository
 
 In this repository (`Python-Foundations-Log`), we are learning the **Python** programming language:
+<img width="120" height="68" alt="لغة-بايثون" src="https://github.com/user-attachments/assets/b646e105-bdc8-4b90-b224-a4dd92275c48" />
+
 * **Overview:** Python is an open-source, object-oriented, high-level programming language created by Guido van Rossum in 1991 at CWI (National Research Institute for Mathematics and Computer Science) in the Netherlands, and is now stewarded by the Python Software Foundation (PSF).
 * **Roots:** Python was influenced by the **ABC** teaching language, which was designed as a clean alternative to BASIC.
 * **Use cases:** Python is a general-purpose language well suited for building applications, scripts, tools, and automation that do not require direct low-level hardware access. Python is used by Google search engine, YouTube, Netflix, Spotify, Instagram ,etc. It is widely used for System programming, GUI programming, Internet Scripting/Web, Gaming, Text programming, Network programming, Commercial Robots and in Space and Scientific applications.
@@ -23,7 +25,8 @@ In this repository (`Python-Foundations-Log`), we are learning the **Python** pr
 
 ## Features of Python
 * Python is an interactive language with simple syntax. After learning python , every other programming language becomes easy. It has become increasingly popular because of it's salient features :-
-<img width="600" height="350" alt="Features-of-Python-1" src="https://github.com/user-attachments/assets/56642f79-612e-4d52-9e2e-1011b62dbe61" />
+<img width="864" height="1152" alt="download" src="https://github.com/user-attachments/assets/971a3251-e029-459a-af13-dee0bc4842fa" />
+
 
 * **Easy to read and learn:** Python uses clean, English-like syntax and relies on indentation instead of curly braces ({}), making code straightforward to write and maintain.
 * **Interpreted execution:** Code runs line by line rather than requiring a separate compilation step, which speeds up testing and makes debugging easier.
