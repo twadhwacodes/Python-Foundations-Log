@@ -1,6 +1,10 @@
-# Introduction to Programming
+# 🐍 Introduction to Programming
 
-**Programming** is the process of writing instructions (a program) for a computer to execute.
+![Python](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Notes-Foundations-2EA44F)
+
+> [!NOTE]
+> **Programming** is the process of writing instructions (a program) for a computer to execute.
 
 Common programming languages include:
 * C
@@ -10,7 +14,7 @@ Common programming languages include:
 * JavaScript
 * OCaml
 
-## About This Repository
+## 📘 About This Repository
 
 In this repository (`Python-Foundations-Log`), we are learning the **Python** programming language:
 
@@ -24,7 +28,8 @@ In this repository (`Python-Foundations-Log`), we are learning the **Python** pr
 > [!TIP]
 > **Fun Fact:** Python was named after the famous comedy show *Monty Python's Flying Circus*, not the snake!
 
-## Features of Python
+> [!WARNING]
+## ⚡Features of Python
 * Python is an interactive language with simple syntax. After learning python , every other programming language becomes easy. It has become increasingly popular because of it's salient features :-
 
 <img width="500" alt="download" src="https://github.com/user-attachments/assets/971a3251-e029-459a-af13-dee0bc4842fa" />
@@ -41,7 +46,8 @@ In this repository (`Python-Foundations-Log`), we are learning the **Python** pr
 * **Free and open-source:** Developed under an OSI-approved open-source license, Python is free to use, modify, and distribute, backed by a massive global developer community
 
 
-## Key Advantages
+> [!WARNING]
+## ✅ Key Advantages
 
 * **Easy to learn and read.** Python uses clean indentation and English-like keywords instead of complex punctuation, which lowers the barrier for beginners and speeds up team collaboration.
 * **Extensive libraries and frameworks.** Through the Python Package Index (PyPI), you get access to hundreds of thousands of pre-built tools so you rarely have to build features from scratch:
@@ -54,7 +60,8 @@ In this repository (`Python-Foundations-Log`), we are learning the **Python** pr
 * **Easy integration.** It integrates well with other languages—such as C, C++, and Java—allowing teams to combine Python's ease of use with the raw speed of compiled languages when needed.
 * **Free, open-source, and backed by a huge community.** Managed by the Python Software Foundation, Python is completely free for commercial and personal use, with millions of active developers contributing tutorials, documentation, and troubleshooting support
 
-## Limitations of Python
+> [!WARNING]
+## ⚠️ Limitations of Python
 
 * **Slower execution speed.** Because Python is an interpreted, dynamically typed language, it executes code line by line rather than compiling directly to machine code. This makes it noticeably slower than compiled languages like C++, Rust, or Go for CPU-intensive tasks.
 * **High memory consumption.** Python’s flexible data types and automatic garbage collection require significantly more RAM than lower-level languages, making it less ideal for memory-constrained environments or embedded hardware.
@@ -64,3 +71,7 @@ In this repository (`Python-Foundations-Log`), we are learning the **Python** pr
 * **Database access layers.** Python’s database abstraction layers (like those in Django or SQLAlchemy) are very convenient, though they can be less mature or harder to optimize for complex, massive-scale enterprise transactions compared to older ecosystems like Java’s JDBC.
 
  
+| ✅ Advantages | ⚠️ Limitations |
+| :--- | :--- |
+| Easy to read and learn | Slower execution speed |
+| Huge library ecosystem | High memory usage |
