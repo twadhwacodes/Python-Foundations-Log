@@ -70,5 +70,5 @@ The following categories of tokens exist:-
 **Punctuators/Delimiters:** These are the symbols which can be used as separators of values or to enclose some values. Examples of delimiters are: () {} [] : , ;
 
 >[!NOTE]
-># symbol is used to insert comments is not considered as a token. That's why any comment itself is not a token.
+> '#' symbol is used to insert comments is not considered as a token. That's why any comment itself is not a token.
 
