@@ -20,22 +20,22 @@ Whatever value we assign to the variable, the data type of the variable will be 
 >
 
 ## 📘 PYTHON CHARACTER SET
->
->Character set is a set of valid characters recognized by Python. It represents any letter, digit or any symbols on the keyboard . Python uses traditional ASCII character set. However, the latest version recognizes the Unicode character set:
->* **Letters:** A-Z,a-z
->* **Digits:** 0-9
->* **Specific Symbols:** + - / * ** \ () [] {} // % = != == < > . "" '' , : ; ! # @ & _ - ^ ?
->*  **Whitespaces:** Blank space, tabs('\t'), carriage return('\r'), newline, formfeed
->*  **Other Character:** All other 256 ASCII and Unicodecharacters
->
->## 📘 TOKENS
->
->A Token is the smallest element of a **Python script** that is meaningful to the interpreter. Each component of a programming statement is referred to as a **token**.
->The following categories of tokens exist:-
->* identifiers
->* keywords
->* literals
->* operators
->* puncuators
->* 
->*  
+
+Character set is a set of valid characters recognized by Python. It represents any letter, digit or any symbols on the keyboard . Python uses traditional ASCII character set. However, the latest version recognizes the Unicode character set:
+* **Letters:** A-Z,a-z
+* **Digits:** 0-9
+* **Specific Symbols:** + - / * ** \ () [] {} // % = != == < > . "" '' , : ; ! # @ & _ - ^ ?
+*  **Whitespaces:** Blank space, tabs('\t'), carriage return('\r'), newline, formfeed
+*  **Other Character:** All other 256 ASCII and Unicodecharacters
+
+## 📘 TOKENS
+
+A Token is the smallest element of a **Python script** that is meaningful to the interpreter. Each component of a programming statement is referred to as a **token**.
+The following categories of tokens exist:-
+* identifiers
+* keywords
+* literals
+* operators
+* puncuators
+* 
+*  
