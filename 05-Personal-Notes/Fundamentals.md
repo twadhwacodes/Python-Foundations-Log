@@ -18,6 +18,7 @@ Whatever value we assign to the variable, the data type of the variable will be 
 >
 >Before going deep, first let's discuss basic elements of Python, viz. character set, token, expression ,statement, operators and input-output,etc.
 >
+>
 >## 📘 PYTHON CHARACTER SET
 >
 >Character set is a set of valid characters recognized by Python. It represents any letter, digit or any symbols on the keyboard . Python uses traditional ASCII character set. However, the latest version recognizes the Unicode character set:
