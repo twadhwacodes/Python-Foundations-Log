@@ -37,5 +37,38 @@ The following categories of tokens exist:-
 * literals
 * operators
 * puncuators
-* 
-*  
+ 
+**Keywords:** The reserved words of python, which have a special fixed meaning for the interpreter, are called Keywords.
+>[!TIP]
+>No keyword can be used as an identifier
+
+**Identifiers:** The  name of an variable, constant, function or module is called an identifier.
+* Some of the rules for defining identifiers are :-
+* First character of an identifier should start with a character or an undercover(_) but not with a digit.
+* No special characters are allowed except underscore(_).
+* Reserve words cannot be used as an identifier.
+* Space is not allowed.
+* Upper and lower case are treated differently.
+
+>[!NOTE]
+>The most commonly used identifier is a variable which is a named memory location that contains a value. The value of a variable can be exchanged depending upon the execution of the program.
+
+* **Examples of valid identifier:** abc,x12y,india_3e1,name,etc.
+* **Examples of invalid identifier:** 12digit,ed@ge, happy place, Roll no., etc.
+
+**Literals(constants):** A fixed numeric or non-numeric value is called a literal. It can be defined as a number, text or other data that represents values to be stored in variables.They are also knowns as constants. 
+* Python supports the following types of literals:-
+* String literals- for example, a="abcd",n="Nepo", etc.
+* Numeric (integer) literal- for example, p=2, f_v=583, etc.
+* Floating literal- for example, d=43.09 , v_i=1.3 , etc.
+* Boolean literal- for example, value=True , value_2 = False, etc.
+* Collection literal- for example, list1=[1,2,5,1,5,2,7], tuple1=(1,8,2,5,3,6,9), etc.
+* None literal- A special literal that indicates the absence of a value or an undefined value.
+
+**Operators:** A symbol or a word that performs some kind of operation on given values and returns the result. Examples of operators are: +, - / ,*, etc.
+
+**Punctuators/Delimiters:** These are the symbols which can be used as separators of values or to enclose some values. Examples of delimiters are: () {} [] : , ;
+
+>[!NOTE]
+># symbol is used to insert comments is not considered as a token. That's why any comment itself is not a token.
+
