@@ -28,3 +28,14 @@ print("The product of the numbers is :-",product)
 
 
 ```python
+distance=900
+avg_speed=int(input("Enter the average speed of the car:- "))
+time_taken=distance/avg_speed
+
+print("The time taken to cover the distance is :-",time_taken,"hr")
+```
+
+<img width="1097" height="341" alt="Screenshot 2026-12-22 005205" src="https://github.com/user-attachments/assets/58621197-a1eb-4dfa-aade-b56f7d40b512" />
+
+
+
