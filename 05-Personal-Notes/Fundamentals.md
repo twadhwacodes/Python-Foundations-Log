@@ -72,11 +72,66 @@ The following categories of tokens exist:-
 >[!NOTE]
 > '#' symbol is used to insert comments is not considered as a token. That's why any comment itself is not a token.
 >
-## Concept of an object
+## 📘 Concept of an object
 *Python treats every value or data item , whatever numeric, string, or other type, as an object in the sense that it can be assigned to some variable or can be passed to a function as an argument. Every object in Python is assigned a unique identity(ID) which remains the same for the lifetime of that object.
 * The ID is akin to the memory address of the object. The function id() returns the identity of an object.
 For Example:-
 
 <img width="1260" height="267" alt="Screenshot 2026-12-21 232640" src="https://github.com/user-attachments/assets/5b94dce6-2609-4f04-8228-a9648be1d94e" />
 
+## Variables And Data Types
+*A variable is like a container that stores values that you can access or change. Variable as the name suggests, has been derived from the word "vary" which means that a variable may vary during the execution of the program .
+*Variable provide a way to associate names with objects.
+
+Let's take an example:- 
+
+<img width="857" height="358" alt="Github 20_12_26 @2" src="https://github.com/user-attachments/assets/8192d379-c29d-44ea-af11-67554509cdf0" />
+
+Let's understand this code line by line :
+* x start with the value  30 and y starts with 40.
+* in line 3, a variable z is created and equals y-x , which is 10.
+* Next, x is changed to the current value of z , which is 10
+* Finally, y is changed to current value of x, which is 10
+* And the value of z remains as it is
+* So, in the end x, y, z all are 10 .
+
+Thus, a variable may vary during the execution of the program
+
+>[!NOTE]
+>print() statement is used to display the value assigned to a variable. The print statement can print multiple values on a single line.
+>The comma(,) separates the list of values and variables that are printed
+>Backslash n(\n) is an escape sequence , it is used to print the following output to next line
+
+
+*A variable has three main components:-
+*A) Identity of the variable
+*B) Type of the Variable
+*C) Value of the Variable
+
+# A) Identity of the variable
+*It refers to the object's (here, variable) address in the memory which does not change once it has been created.
+
+<img width="245" height="84" alt="Screenshot 2026-12-21 235955" src="https://github.com/user-attachments/assets/ce5a7ac9-11c8-409a-9827-7060d31a0763" />
+
+
+# B) Type (Data Type ) of the Variable:
+*In Python , each value is an object and has a data type associated with it.
+*Data type refers to the value it has and the allowable oprations on those value.
+
+<img width="343" height="259" alt="Screenshot 2026-12-22 000657" src="https://github.com/user-attachments/assets/a156a62a-f72a-4e6b-81ba-9f3a97af79e1" />
+
+**Number:**
+*Number data type stores numeric values.
+*Long integers do not form a separate group of instructions but are included in integer or 'int'.
+
+a) **int(integer):** Integers represent whole numbers without any fractional part. They can be positive or negative and have unlimited size in Python.
+>[!Note]
+>An integer can be of any length.
+
+<img width="757" height="465" alt="Screenshot 2026-12-22 001915" src="https://github.com/user-attachments/assets/76bedd9e-f715-4e34-833d-a1fab2dac578" />
+
+*Examples of integers recognized by python are: 6,-43,4445656,-56565431649842231657922010000116443316,etc.
+*While writing a large integer value , do not use commas to separate digits.Also, integers should not have leading zeroes.
+>[!Note]
+>Range of an integer in Python has unlimited range, subject to available memory.
 
