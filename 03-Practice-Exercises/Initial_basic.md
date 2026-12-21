@@ -3,7 +3,11 @@ Here, in this respository, we are gonna do some basic questions of python .
 
 ## Question 1 :
 **Write a python script to input two numbers and find their sum and product.**
+
+
 **Answer:-**
+
+
 ```python
 num_1=int(input("Enter the first number:- "))
 num_2=int(input("Enter the second number:- "))
@@ -18,4 +22,9 @@ print("The product of the numbers is :-",product)
 
 ## Question 2:
 **A student has to travel a distance of 900 km by car at a certain average speed. Write a python script to find the total time taken to cover the distance
+
+
 **Answer:-**
+
+
+```python
