@@ -71,4 +71,12 @@ The following categories of tokens exist:-
 
 >[!NOTE]
 > '#' symbol is used to insert comments is not considered as a token. That's why any comment itself is not a token.
+>
+## Concept of an object
+*Python treats every value or data item , whatever numeric, string, or other type, as an object in the sense that it can be assigned to some variable or can be passed to a function as an argument. Every object in Python is assigned a unique identity(ID) which remains the same for the lifetime of that object.
+* The ID is akin to the memory address of the object. The function id() returns the identity of an object.
+For Example:-
+
+<img width="1260" height="267" alt="Screenshot 2026-12-21 232640" src="https://github.com/user-attachments/assets/5b94dce6-2609-4f04-8228-a9648be1d94e" />
+
 
