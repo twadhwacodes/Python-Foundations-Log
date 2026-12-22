@@ -19,7 +19,7 @@ print("The product of the numbers is :-",product)
 
 <img width="643" height="160" alt="Screenshot 2026-12-22 004326" src="https://github.com/user-attachments/assets/8371dde0-49f1-445b-aa77-1babf21ba4f6" />
 
----
+
 
 ## Question 2:
 **A student has to travel a distance of 900 km by car at a certain average speed. Write a python script to find the total time taken to cover the distance
