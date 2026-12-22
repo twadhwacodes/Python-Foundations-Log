@@ -19,7 +19,7 @@ print("The product of the numbers is :-",product)
 
 <img width="643" height="160" alt="Screenshot 2026-12-22 004326" src="https://github.com/user-attachments/assets/8371dde0-49f1-445b-aa77-1babf21ba4f6" />
 
-
+---
 
 ## Question 2:
 **A student has to travel a distance of 900 km by car at a certain average speed. Write a python script to find the total time taken to cover the distance
@@ -41,7 +41,7 @@ print("The time taken to cover the distance is :-",time_taken,"hr")
 ---
 
 ## Question 3:
-**Write a python code to calculate simple interest by inputting the value of principal amount, rate and time period from the user .
+**Write a python code to calculate simple interest by inputting the value of principal amount, rate and time period from the user.**
 
 **Answers:-**
 
@@ -60,3 +60,37 @@ print("Amount payable:- ",amount)
 
 
 ---
+
+## Question 4:
+**Write a program to convert the time inputted in minutes into hours and remaining minutes.**
+
+**Answers:-**
+
+```python
+time=int(input("Enter the time in minutes:- "))
+hours=time//60
+minutes=time%60
+print("Hours are :- ",hours)
+print("Minutes are :-", minutes)
+```
+
+<img width="557" height="351" alt="Screenshot 2026-12-23 003752" src="https://github.com/user-attachments/assets/20e6303b-b1a6-41fe-9717-d8dc455ba1a6" />
+
+---
+
+## Question 5:
+**Write a program to obtain temperature in Celsius and convert it into Fahrenheit using the formula:  F= C*9/5 +32**
+
+**Answers:-**
+
+```python
+celsius= float(input("Enter the temperature in celsius:- "))
+print("Temperature in celsius :-",celsius)
+fahrenheit = (celsius*9)/5 +32
+print("Temperature in fahreheit is:-",fahrenheit)
+```
+
+<img width="641" height="114" alt="Screenshot 2026-12-23 004722" src="https://github.com/user-attachments/assets/14b7020e-003a-41b2-8baa-43ed993fb9ad" />
+
+---
+
