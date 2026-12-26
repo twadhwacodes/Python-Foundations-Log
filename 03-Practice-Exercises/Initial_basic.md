@@ -116,7 +116,7 @@ print("Selling price:- ",selling_price)
 
 **Answers:-**
 
-``python
+```python
 year=int(input("Enter the year number you wish:-  "))
 if year%400 == 0 or year%4 == 0 and year%100 !=0:
     print(year,"is a leap year.")
