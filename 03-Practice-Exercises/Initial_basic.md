@@ -130,3 +130,79 @@ else:
 
 ---
 
+
+## Question 8:
+**Write a python program that accepts cost price and quantity of pencil from the user. Calculate and display total price.**
+
+
+```python
+cost_price=int(input("Enter the cost price of pencil:- "))
+quantity=int(input("Enter the quantity:- "))
+total_price=cost_price*quantity
+print("Total price is:- ",total_price)
+```
+
+<img width="581" height="123" alt="Screenshot 2026-12-27 011918" src="https://github.com/user-attachments/assets/a18a135a-60db-4855-90ca-23a939575212" />
+
+
+---
+
+## Question 9:
+**Write a program that asks the user to enter their name and age. Print a message addressed to the user that tells the user the year in which they will turn 100 years old.**
+
+```python
+name=input("Enter your name:- ").capitalize()
+age=int(input("Enter your age:- "))
+year=2026+ (100-age)
+print(name,":You will turn 100 in",year)
+```
+
+<img width="531" height="107" alt="Screenshot 2026-12-27 012443" src="https://github.com/user-attachments/assets/f50936c6-5db5-4032-9938-612deed7dd84" />
+
+---
+
+## Question 10:
+**Write a program to swap two numbers using a third variable.**
+
+```python
+a=int(input("Enter the first number:- "))
+b=int(input("Enter the first number:- "))
+print("-"*75)
+print("Before Swapping Values:- ")
+print("Value of first variable a is:- ",a)
+print("Value of second variable b is:- ",b)
+print("-"*75)
+c=a
+a=b
+b=c
+print("After Swapping Values:- ")
+print("Value of first variable a is:- ",a)
+print("Value of second variable b is:- ",b)
+print("-"*75)
+```
+
+<img width="665" height="417" alt="Screenshot 2026-12-27 020746" src="https://github.com/user-attachments/assets/98a339ee-8588-445f-985a-195ea9c42c33" />
+
+---
+
+## Question 11:
+***Write a program to swap two numbers without using a third variable.**
+```python
+a=int(input("Enter the first number:- "))
+b=int(input("Enter the first number:- "))
+print("-"*75)
+print("Before Swapping Values:- ")
+print("Value of first variable a is:- ",a)
+print("Value of second variable b is:- ",b)
+print("-"*75)
+a,b=b,a
+print("After Swapping Values:- ")
+print("Value of first variable a is:- ",a)
+print("Value of second variable b is:- ",b)
+print("-"*75)
+```
+
+<img width="665" height="417" alt="Screenshot 2026-12-27 020746" src="https://github.com/user-attachments/assets/98a339ee-8588-445f-985a-195ea9c42c33" />
+
+
+---
