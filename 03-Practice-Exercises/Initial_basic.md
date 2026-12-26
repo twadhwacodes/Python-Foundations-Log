@@ -94,3 +94,39 @@ print("Temperature in fahreheit is:-",fahrenheit)
 
 ---
 
+## Question 6:
+**Write a program to calculate and display the selling price of an item. Cost price and profit is to be accepted by user.**
+
+**Answers:-**
+
+``python
+cost_price=int(input("Enter the cost price:- "))
+profit=int(input("Enter the profit:- "))
+selling_price=cost_price + profit
+print("Selling price:- ",selling_price)
+```
+
+<img width="436" height="121" alt="Screenshot 2026-12-27 000443" src="https://github.com/user-attachments/assets/54a6d1b6-5997-44ad-bedb-64d6786a38d8" />
+
+---
+
+## Question 7:
+**A year is a leap year if it is divisible by 4, except that years divisible by 100 are not leap years unless they are also divisible by 400. Write a program that asks the user for a year and print whether it is a leap year or not.**
+
+
+**Answers:-**
+
+``python
+year=int(input("Enter the year number you wish:-  "))
+if year%400 == 0 or year%4 == 0 and year%100 !=0:
+    print(year,"is a leap year.")
+else:
+    print(year,"is not a leap year.")
+
+```
+
+<img width="681" height="73" alt="Screenshot 2026-12-27 001231" src="https://github.com/user-attachments/assets/ccbfe761-fc9c-473b-bc43-eb909ff52c42" />
+
+
+---
+
