@@ -135,3 +135,12 @@ a) **int(integer):** Integers represent whole numbers without any fractional par
 >[!Note]
 >Range of an integer in Python has unlimited range, subject to available memory.
 
+b) **float(floating point number):** Floating point numbers denote real numbers or floating point values(i.e., numbers with fractional part).Floating point numbers are written with a decimal point that separates the integer from the fractional numbers.
+>[!Note]
+>The fractional part of a floating point number can also be 0 (zero).
+
+*Examples of floating point numbers are: 52.23.20.3036,-62.78, etc.
+>[!Note]
+>A value stored as a floating point number in python can have a maximum of 53 bits of precision.
+
+c)
