@@ -99,7 +99,7 @@ print("Temperature in fahreheit is:-",fahrenheit)
 
 **Answers:-**
 
-``python
+```python
 cost_price=int(input("Enter the cost price:- "))
 profit=int(input("Enter the profit:- "))
 selling_price=cost_price + profit
