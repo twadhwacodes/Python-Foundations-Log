@@ -165,4 +165,14 @@ c) **complex numbers:** Complex numbers in python are made up of pairs of real a
 
 <img width="331" height="236" alt="Screenshot 2026-12-28 234607" src="https://github.com/user-attachments/assets/ab75320f-c1e4-4703-8aab-7786e97e80bb" />
 
+**Sequence:**
+*A sequence is a group of items with a well-defined ordering where each item is indexed by an integer. The three sequence data types available in python are strings, lists and tuples.
+
+a)**String:** A string is a sequence of characters that can be a combination of letters, numbers and special symbols, enclosed within quotation marks, single or double or triple (' ' or " " or "' "'). These quotes are not part of the string. They only define the starting and ending of the string. A string may have any character, sign or even space in between them.
+
+*For examples,
+
+<img width="411" height="236" alt="Screenshot 2026-12-29 000002" src="https://github.com/user-attachments/assets/6f7aaa5d-8bfa-4ecf-b20a-26f69b67ee0a" />
+
+
 
