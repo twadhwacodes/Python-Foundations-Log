@@ -73,15 +73,15 @@ The following categories of tokens exist:-
 > '#' symbol is used to insert comments is not considered as a token. That's why any comment itself is not a token.
 >
 ## 📘 Concept of an object
-*Python treats every value or data item , whatever numeric, string, or other type, as an object in the sense that it can be assigned to some variable or can be passed to a function as an argument. Every object in Python is assigned a unique identity(ID) which remains the same for the lifetime of that object.
+* Python treats every value or data item , whatever numeric, string, or other type, as an object in the sense that it can be assigned to some variable or can be passed to a function as an argument. Every object in Python is assigned a unique identity(ID) which remains the same for the lifetime of that object.
 * The ID is akin to the memory address of the object. The function id() returns the identity of an object.
 For Example:-
 
 <img width="1260" height="267" alt="Screenshot 2026-12-21 232640" src="https://github.com/user-attachments/assets/5b94dce6-2609-4f04-8228-a9648be1d94e" />
 
 ## Variables And Data Types
-*A variable is like a container that stores values that you can access or change. Variable as the name suggests, has been derived from the word "vary" which means that a variable may vary during the execution of the program .
-*Variable provide a way to associate names with objects.
+* A variable is like a container that stores values that you can access or change. Variable as the name suggests, has been derived from the word "vary" which means that a variable may vary during the execution of the program .
+* Variable provide a way to associate names with objects.
 
 Let's take an example:- 
 
@@ -103,26 +103,26 @@ Thus, a variable may vary during the execution of the program
 >Backslash n(\n) is an escape sequence , it is used to print the following output to next line
 
 
-*A variable has three main components:-
-*A) Identity of the variable
-*B) Type of the Variable
-*C) Value of the Variable
+* A variable has three main components:-
+* A) Identity of the variable
+* B) Type of the Variable
+* C) Value of the Variable
 
 # A) Identity of the variable
-*It refers to the object's (here, variable) address in the memory which does not change once it has been created.
+* It refers to the object's (here, variable) address in the memory which does not change once it has been created.
 
 <img width="245" height="84" alt="Screenshot 2026-12-21 235955" src="https://github.com/user-attachments/assets/ce5a7ac9-11c8-409a-9827-7060d31a0763" />
 
 
 # B) Type (Data Type ) of the Variable:
-*In Python , each value is an object and has a data type associated with it.
-*Data type refers to the value it has and the allowable oprations on those value.
+* In Python , each value is an object and has a data type associated with it.
+* Data type refers to the value it has and the allowable oprations on those value.
 
 <img width="343" height="259" alt="Screenshot 2026-12-22 000657" src="https://github.com/user-attachments/assets/a156a62a-f72a-4e6b-81ba-9f3a97af79e1" />
 
 **Number:**
-*Number data type stores numeric values.
-*Long integers do not form a separate group of instructions but are included in integer or 'int'.
+* Number data type stores numeric values.
+* Long integers do not form a separate group of instructions but are included in integer or 'int'.
 
 a) **int(integer):** Integers represent whole numbers without any fractional part. They can be positive or negative and have unlimited size in Python.
 >[!Note]
@@ -130,8 +130,8 @@ a) **int(integer):** Integers represent whole numbers without any fractional par
 
 <img width="757" height="465" alt="Screenshot 2026-12-22 001915" src="https://github.com/user-attachments/assets/76bedd9e-f715-4e34-833d-a1fab2dac578" />
 
-*Examples of integers recognized by python are: 6,-43,4445656,-56565431649842231657922010000116443316,etc.
-*While writing a large integer value , do not use commas to separate digits.Also, integers should not have leading zeroes.
+* Examples of integers recognized by python are: 6,-43,4445656,-56565431649842231657922010000116443316,etc.
+* While writing a large integer value , do not use commas to separate digits.Also, integers should not have leading zeroes.
 >[!Note]
 >Range of an integer in Python has unlimited range, subject to available memory.
 
@@ -139,7 +139,7 @@ b) **float(floating point number):** Floating point numbers denote real numbers 
 >[!Note]
 >The fractional part of a floating point number can also be 0 (zero).
 
-*Examples of floating point numbers are: 52.23.20.3036,-62.78, etc.
+* Examples of floating point numbers are: 52.23.20.3036,-62.78, etc.
 >[!Note]
 >A value stored as a floating point number in python can have a maximum of 53 bits of precision.
 
@@ -148,29 +148,29 @@ c) **complex numbers:** Complex numbers in python are made up of pairs of real a
 <img width="416" height="434" alt="Screenshot 2026-12-28 234411" src="https://github.com/user-attachments/assets/d3ab6857-31eb-494b-a965-a6cc7620a438" />
 
 
-*Examples of complex numbers are : 6+3J, 5-7J , -1-9J ,etc
+* Examples of complex numbers are : 6+3J, 5-7J , -1-9J ,etc
 >[!Note]
 >Complex numbers are not extensively used in python programming
 
 **Bool (BOolean):**
-*Boolean data type is a sub-type of integer. It represents one of the two possible values-True or False. Any expression which can be True or False has the data type bool.
+* Boolean data type is a sub-type of integer. It represents one of the two possible values-True or False. Any expression which can be True or False has the data type bool.
 
 >[!Note]
 >A Boolean True value is non-zero, nuo-null and non-empty.
 
 
 
-*Examples of Boolean are:-
+* Examples of Boolean are:-
 
 
 <img width="331" height="236" alt="Screenshot 2026-12-28 234607" src="https://github.com/user-attachments/assets/ab75320f-c1e4-4703-8aab-7786e97e80bb" />
 
 **Sequence:**
-*A sequence is a group of items with a well-defined ordering where each item is indexed by an integer. The three sequence data types available in python are strings, lists and tuples.
+* A sequence is a group of items with a well-defined ordering where each item is indexed by an integer. The three sequence data types available in python are strings, lists and tuples.
 
 a)**String:** A string is a sequence of characters that can be a combination of letters, numbers and special symbols, enclosed within quotation marks, single or double or triple (' ' or " " or "' "'). These quotes are not part of the string. They only define the starting and ending of the string. A string may have any character, sign or even space in between them.
 
-*For examples,
+* For examples,
 
 <img width="411" height="236" alt="Screenshot 2026-12-29 000002" src="https://github.com/user-attachments/assets/6f7aaa5d-8bfa-4ecf-b20a-26f69b67ee0a" />
 
