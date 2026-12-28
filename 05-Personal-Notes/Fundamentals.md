@@ -143,4 +143,26 @@ b) **float(floating point number):** Floating point numbers denote real numbers 
 >[!Note]
 >A value stored as a floating point number in python can have a maximum of 53 bits of precision.
 
-c)
+c) **complex numbers:** Complex numbers in python are made up of pairs of real and imaginary numbers. They take the form 'x + yJ' or 'x + yj' , where 'x' is a float and the real part of the complex number. On the other side is yJ, where 'y' is a float and J, or its lowercase indicates the square root of an imaginary number -1. This makes 'y' the imaginary part of the complex number.
+
+<img width="416" height="434" alt="Screenshot 2026-12-28 234411" src="https://github.com/user-attachments/assets/d3ab6857-31eb-494b-a965-a6cc7620a438" />
+
+
+*Examples of complex numbers are : 6+3J, 5-7J , -1-9J ,etc
+>[!Note]
+>Complex numbers are not extensively used in python programming
+
+**Bool (BOolean):**
+*Boolean data type is a sub-type of integer. It represents one of the two possible values-True or False. Any expression which can be True or False has the data type bool.
+
+>[!Note]
+>A Boolean True value is non-zero, nuo-null and non-empty.
+
+
+
+*Examples of Boolean are:-
+
+
+<img width="331" height="236" alt="Screenshot 2026-12-28 234607" src="https://github.com/user-attachments/assets/ab75320f-c1e4-4703-8aab-7786e97e80bb" />
+
+
