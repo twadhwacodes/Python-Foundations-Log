@@ -186,4 +186,8 @@ b) **List:** List is a sequence of items separated by commas and the items are e
  
 c) **Tuple:** Tuple is a sequence of items separated by commas and items are enclosed in parenthesis(). This is unlike list, where values are enclosed in square brackets[]. Once created , cannot change the tuple.
 
+* For examples:-
+
+* <img width="544" height="121" alt="Screenshot 2026-12-29 001902" src="https://github.com/user-attachments/assets/0975849d-3ab5-4508-9a7e-988a0be0ebf9" />
+
 
