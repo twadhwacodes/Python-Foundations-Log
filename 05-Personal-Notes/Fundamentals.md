@@ -170,9 +170,20 @@ c) **complex numbers:** Complex numbers in python are made up of pairs of real a
 
 a)**String:** A string is a sequence of characters that can be a combination of letters, numbers and special symbols, enclosed within quotation marks, single or double or triple (' ' or " " or "' "'). These quotes are not part of the string. They only define the starting and ending of the string. A string may have any character, sign or even space in between them.
 
-* For examples,
+* For examples:-
 
 <img width="411" height="236" alt="Screenshot 2026-12-29 000002" src="https://github.com/user-attachments/assets/6f7aaa5d-8bfa-4ecf-b20a-26f69b67ee0a" />
 
+
+>[!Note]
+>String literals in python are defined by enclosing text in either type of quotes- single quotes or double quotes. Multiline strings can be represented by using even triple quotes.
+
+
+b) **List:** List is a sequence of items separated by commas and the items are enclosed in square brackets[].
+* For examples:-
+
+* <img width="708" height="127" alt="Screenshot 2026-12-29 001759" src="https://github.com/user-attachments/assets/c334a278-abc6-4ab4-835c-d4a2f4edb127" />
+ 
+c) **Tuple:** Tuple is a sequence of items separated by commas and items are enclosed in parenthesis(). This is unlike list, where values are enclosed in square brackets[]. Once created , cannot change the tuple.
 
 
