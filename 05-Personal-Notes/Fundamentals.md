@@ -158,7 +158,9 @@ c) **complex numbers:** Complex numbers in python are made up of pairs of real a
 >[!Note]
 >A Boolean True value is non-zero, nuo-null and non-empty.
 
-
+>[!Caution]
+>Remember:- The Boolean argument should always have T(capital letter) for True and F(capital letter) for False.
+ 
 
 * Examples of Boolean are:-
 
@@ -240,4 +242,18 @@ c) **Tuple:** Tuple is a sequence of items separated by commas and items are enc
 
 <img width="305" height="314" alt="Screenshot 2026-12-31 001826" src="https://github.com/user-attachments/assets/9c944355-48e2-460c-a0dd-aefdd797587a" />
 
->[!Note]
+>[!Tip]
+>**Usage of Python Data Types:**
+>It is preferred to use lists when we need a simple iterable collection of data that may be frequently modified.
+>Tuples are used when we do not need any change in the data.
+>If our data is being constantly modified or we need a fast lookup based on a custom key or we need a logical association between the key-value pair, it is preferred to use dictionaries.
+
+**Type():**
+* If we need to know the type of a variable, *i.e.*, what type of values does it hold /point to, then type() function can be used.
+
+
+* For example:- 
+
+<img width="355" height="705" alt="Screenshot 2026-12-31 003712" src="https://github.com/user-attachments/assets/bf0f99ed-b885-4602-af72-1d0a3edef8f8" />
+  
+<img width="648" height="243" alt="Screenshot 2026-12-31 003730" src="https://github.com/user-attachments/assets/5a111909-6d38-4f50-9913-8fc543ecf74a" />
