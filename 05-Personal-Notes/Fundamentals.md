@@ -231,8 +231,13 @@ c) **Tuple:** Tuple is a sequence of items separated by commas and items are enc
 **None:**
 * This is a special data type with a single value. It is used to signify the absence of value/condition evaluating to false in a situation. It is represented by None. Python doesn't display anything when we give the command to display the value of a variable containing value as None. On the other hand, None will be displayed by printing the value of the variable containing None using print() statement.
 
+>[!Caution]
+>Remember:- The first character in None should always be capital
+
+
 *For example:- 
 
 
 <img width="305" height="314" alt="Screenshot 2026-12-31 001826" src="https://github.com/user-attachments/assets/9c944355-48e2-460c-a0dd-aefdd797587a" />
 
+>[!Note]
