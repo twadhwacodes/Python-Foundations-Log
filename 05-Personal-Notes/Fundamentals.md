@@ -190,7 +190,26 @@ c) **Tuple:** Tuple is a sequence of items separated by commas and items are enc
 
 <img width="544" height="121" alt="Screenshot 2026-12-29 001902" src="https://github.com/user-attachments/assets/0975849d-3ab5-4508-9a7e-988a0be0ebf9" />
 
-
->[!Note]
+> [!NOTE]
+> **Escape Sequence:-** Python allows you to represent a string containing non-graphic characters (characters that cannot be directly typed from the keyboard, such as backspace, tab space, or carriage return) using escape sequences. An escape sequence is written as a backslash (`\`) followed by one or more characters.
 >
->**Escape Sequence:-** Python allows to represent a string constituting non-graphic characters as well. Non-graphic characters are those characters which cannot be directly typed from the keyboard, such as, backspace, tab space, carriage return , etc. . Theses non-graphic characters are represented by using escape sequences. An escape sequence is represented by a backslash(\) followed by one or more characters
+> Remember: the backslash (`\`) is interpreted as an escape marker rather than a literal character unless escaped (`\\`) or using a raw string (`r"..."`).
+
+| Escape Sequence | Meaning | Example |
+| :--- | :--- | :--- |
+| `\\` | Backslash | `"C:\\path"` or `r"C:\path"` |
+| `\'` | Single quote | `'It\'s'` |
+| `\"` | Double quote | `"Say \"hi\""` |
+| `\n` | Newline (line feed) | `"Line 1\nLine 2"` |
+| `\r` | Carriage return | `"abc\rXY"` |
+| `\t` | Horizontal tab | `"Col1\tCol2"` |
+| `\b` | Backspace | `"abc\b"` |
+| `\f` | Form feed | `"Page1\fPage2"` |
+| `\a` | ASCII bell (alert) | `"\a"` |
+| `\v` | Vertical tab | `"A\vB"` |
+| `\0` | Null character | `"\0"` |
+| `\ooo` | Octal value (1–3 digits) | `"\101"` (`'A'`) |
+| `\xhh` | Hex value (2 hex digits) | `"\x41"` (`'A'`) |
+| `\uhhhh` | 16-bit Unicode character | `"\u0041"` (`'A'`) |
+| `\Uhhhhhhhh` | 32-bit Unicode character | `"\U0001F600"` (`'😀'`) |
+| `\N{name}` | Unicode character by name | `"\N{COPYRIGHT SIGN}"` (`'©'`) |
