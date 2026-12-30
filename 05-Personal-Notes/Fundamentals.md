@@ -257,3 +257,21 @@ c) **Tuple:** Tuple is a sequence of items separated by commas and items are enc
 <img width="355" height="705" alt="Screenshot 2026-12-31 003712" src="https://github.com/user-attachments/assets/bf0f99ed-b885-4602-af72-1d0a3edef8f8" />
   
 <img width="648" height="243" alt="Screenshot 2026-12-31 003730" src="https://github.com/user-attachments/assets/5a111909-6d38-4f50-9913-8fc543ecf74a" />
+
+
+# Value of the Variable/Object:
+* Variables provide a means to name values so that they can be used and manipulated later. To bind value to a variable, we use assignment operator(=) . This process is called as building of a variable.
+
+**The assignment operator(=)**
+* Values are assigned to variable using assignment operator(=).
+
+* For example:-
+
+<img width="356" height="121" alt="Screenshot 2026-12-31 004857" src="https://github.com/user-attachments/assets/158082bb-c6e3-4bd8-a799-b0b918244d62" />
+
+**Concept of L-value and R-value:**
+The L-value represents an object that occupies some identifiable address in memory.
+
+The variable which is at the left-hand side of an assignment operator is called the Left value or the L-value. There can be any valid expression on the right-hand side of the assignment operator. The expression which is at the right-hand side of an assignment operator is called the Right value or R-value.
+
+ 
