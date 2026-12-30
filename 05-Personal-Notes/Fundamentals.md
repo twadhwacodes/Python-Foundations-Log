@@ -152,7 +152,7 @@ c) **complex numbers:** Complex numbers in python are made up of pairs of real a
 >[!Note]
 >Complex numbers are not extensively used in python programming
 
-**Bool (BOolean):**
+**Bool (Boolean):**
 * Boolean data type is a sub-type of integer. It represents one of the two possible values-True or False. Any expression which can be True or False has the data type bool.
 
 >[!Note]
@@ -213,3 +213,17 @@ c) **Tuple:** Tuple is a sequence of items separated by commas and items are enc
 | `\uhhhh` | 16-bit Unicode character | `"\u0041"` (`'A'`) |
 | `\Uhhhhhhhh` | 32-bit Unicode character | `"\U0001F600"` (`'😀'`) |
 | `\N{name}` | Unicode character by name | `"\N{COPYRIGHT SIGN}"` (`'©'`) |
+
+
+
+
+**Mapping:**
+* A mapping object maps immutable values to arbitrary objects.
+* This data type is ordered and mutable.
+* There is currently only one standard mapping type, the dictionary.
+
+ * **Dictionary:-** Dictionary in python holds data item in key value pairs. Items in a dictionary are enclosed in curly brackets {}. Dictionaries permit faster access to data. Every key is separated from its value using a colon(:) sign. The key-value pair can be accessed using the key. The keys can be of any immutable data type and their values of any data type .
+
+* For example:-
+
+<img width="768" height="198" alt="Screenshot 2026-12-31 001106" src="https://github.com/user-attachments/assets/dab2e38e-b221-44ac-9b68-0f69556e378f" />
