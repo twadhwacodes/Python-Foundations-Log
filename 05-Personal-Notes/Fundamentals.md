@@ -270,3 +270,10 @@ c) **Tuple:** Tuple is a sequence of items separated by commas and items are enc
 <img width="356" height="121" alt="Screenshot 2026-12-31 004857" src="https://github.com/user-attachments/assets/158082bb-c6e3-4bd8-a799-b0b918244d62" />
 
 
+**Concept of L-value and R-value:**
+The L-value represents an object that occupies some identifiable address in memory.
+
+The variable which is at the left-hand side of an assignment operator is called the Left value or the L-value. There can be any valid expression on the right-hand side of the assignment operator. The expression which is at the right-hand side of an assignment operator is called the Right value or R-value.
+
+ 
+
