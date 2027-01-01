@@ -275,5 +275,8 @@ The L-value represents an object that occupies some identifiable address in memo
 
 The variable which is at the left-hand side of an assignment operator is called the Left value or the L-value. There can be any valid expression on the right-hand side of the assignment operator. The expression which is at the right-hand side of an assignment operator is called the Right value or R-value.
 
- 
+## Multiple Assignments
+
+in python we can declare multiple variables in a single statement .It is used to enhance the readability of the program.
+
 
