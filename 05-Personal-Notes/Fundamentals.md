@@ -284,4 +284,4 @@ Multiple assignments can be done in following two ways:-
       var1,var2,var3,...varN=value1,value2,value3,....,valueN
 * this statement will declare  variables var1,var2,var3,...,varN with value1,value2,value3,....valueN respectively.
    
-
+* **Assigning same value to multiple variables
