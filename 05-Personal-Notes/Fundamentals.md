@@ -315,4 +315,14 @@ The rules to be followed are:-
 >[!Tip]
 >Once an immutable objects loses its binding to its variable, the Python interpreter may delete the object and release the allocated memory to be used for other tasks. This process of automatic memory management is called Garbage Collection.
 
+## Keywords 
+Keywords are different from variable names. Keywords are reserved words used in Python interpreter to recognize the structure of a program.
+For checking the list of keywords do this:-
+
+
+<img width="1352" height="266" alt="Screenshot 2027-01-02 005754" src="https://github.com/user-attachments/assets/001df9de-3609-4df4-82ef-c35ec05f0c4a" />
+
+>[!Tip]
+>All the keywords are in small alphabets except for False, True and None, which start with capital alphabets.
+
 
