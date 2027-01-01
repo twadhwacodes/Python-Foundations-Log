@@ -280,6 +280,7 @@ The variable which is at the left-hand side of an assignment operator is called 
 In python we can declare multiple variables in a single statement .It is used to enhance the readability of the program.
 Multiple assignments can be done in following two ways:- 
 * **Assigning multiple values to multiple variables:**
+
                var1,var2,var3,...var*n*=value1,value2,value3,....,value*n*
 * this statement will declare  variables var1,var2,var3,...,var*n* with value1,value2,value3,....value4 respectively.
    
