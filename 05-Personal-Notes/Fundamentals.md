@@ -301,3 +301,15 @@ The rules to be followed are:-
 * Variable names are case-sensitive, *i.e.*, name and NAME are two different variables.
 * A variable should always give an indication of what they are used for.
 
+## Mutable and Immutable Data Types
+
+* Variables, whose value can be changed after they are created and assigned, are called **mutable variables.**
+* 
+* Variables, whose value cannot be changed after they are created and assigned, are called **immutable variables.** When an attempt is made to update the value of an immutable variable, the old variable is destroyed and a new variable is created by the same name in memory.
+
+* **Examples of mutable objects:-** list, dictionary, set, etc.
+* **Examples of immutable objects:-** int, float, complex, bool, string, tuple, etc.
+
+ Python handles mutable and immutable objects differently. Immutable objects are quicker to access than mutable objects. Also, immutable objects are fundamentally expensive to "change" because doing so involves creating a copy. Changing mutable objects is cheap.
+ 
+
