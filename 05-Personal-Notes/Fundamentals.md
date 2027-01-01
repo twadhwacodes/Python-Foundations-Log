@@ -282,6 +282,22 @@ Multiple assignments can be done in following two ways:-
 * **Assigning multiple values to multiple variables:**
 
       var1,var2,var3,...varN=value1,value2,value3,....,valueN
-* this statement will declare  variables var1,var2,var3,...,varN with value1,value2,value3,....valueN respectively.
+* This statement will declare  variables var1,var2,var3,...,varN with value1,value2,value3,....valueN respectively.
    
-* **Assigning same value to multiple variables
+* **Assigning same value to multiple variables:**
+  
+      var1=var2=var3=...=varN= value1
+* This statement will declare variables var1,var2,var3,...,varN, all with value1.
+
+
+## Variable Names
+
+There are certain rules in python which have to be followed to form valid variable names. Any variable that violates these rules will be an invalid variable name.
+The rules to be followed are:- 
+* A variable must start with an alphabet or an underscore character. No other.
+* A variable cannot contain spaces.
+* A variable name can contain any number of letters, digits and underscore(_). No other character apart from these are allowed.
+* A python keyword cannot be used as a variable name.
+* Variable names are case-sensitive, *i.e.*, name and NAME are two different variables.
+* A variable should always give an indication of what they are used for.
+
