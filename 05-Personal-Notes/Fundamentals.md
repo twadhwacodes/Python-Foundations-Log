@@ -312,4 +312,7 @@ The rules to be followed are:-
 
  Python handles mutable and immutable objects differently. Immutable objects are quicker to access than mutable objects. Also, immutable objects are fundamentally expensive to "change" because doing so involves creating a copy. Changing mutable objects is cheap.
  
+>[!Tip]
+>Once an immutable objects loses its binding to its variable, the Python interpreter may delete the object and release the allocated memory to be used for other tasks. This process of automatic memory management is called Garbage Collection.
+
 
